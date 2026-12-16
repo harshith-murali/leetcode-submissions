@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/harshith-murali/leetcode-submissions/tree/master/0056-merge-intervals) |
 | [0068-text-justification](https://github.com/harshith-murali/leetcode-submissions/tree/master/0068-text-justification) |
 | [0074-search-a-2d-matrix](https://github.com/harshith-murali/leetcode-submissions/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/harshith-murali/leetcode-submissions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/harshith-murali/leetcode-submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/harshith-murali/leetcode-submissions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0090-subsets-ii](https://github.com/harshith-murali/leetcode-submissions/tree/master/0090-subsets-ii) |
@@ -343,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/harshith-murali/leetcode-submissions/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/harshith-murali/leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/harshith-murali/leetcode-submissions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/harshith-murali/leetcode-submissions/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/harshith-murali/leetcode-submissions/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/harshith-murali/leetcode-submissions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/harshith-murali/leetcode-submissions/tree/master/0268-missing-number) |
@@ -516,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/harshith-murali/leetcode-submissions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/harshith-murali/leetcode-submissions/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/harshith-murali/leetcode-submissions/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/harshith-murali/leetcode-submissions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/harshith-murali/leetcode-submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/harshith-murali/leetcode-submissions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/harshith-murali/leetcode-submissions/tree/master/0086-partition-list) |
@@ -801,4 +804,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1137-n-th-tribonacci-number](https://github.com/harshith-murali/leetcode-submissions/tree/master/1137-n-th-tribonacci-number) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/harshith-murali/leetcode-submissions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/harshith-murali/leetcode-submissions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
