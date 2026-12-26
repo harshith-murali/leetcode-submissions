@@ -1,45 +1,52 @@
 class Solution {
 public:
     void setZeroes(vector<vector<int>>& matrix) {
-        int m = matrix.size();
-        int n = matrix[0].size();
-        int col0 = 1;
+        int n = matrix.size();
+        int m = matrix[0].size();
 
-        // Step 1: Mark rows and columns
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
-                if (matrix[i][j] == 0) {
+        bool firstRowImpacted = false;
+        bool firstColImpacted = false;
+
+        for(int col = 0; col < m; col++){
+            if(matrix[0][col] == 0){
+                firstRowImpacted = true;
+            }
+        }
+
+        for(int row = 0; row < n; row++){
+            if(matrix[row][0] == 0){
+                firstColImpacted = true;
+            }
+        }
+
+        // Set markers
+        for(int i = 1; i < n; i++){
+            for(int j = 1; j < m; j++){
+                if(matrix[i][j] == 0){
                     matrix[i][0] = 0;
-
-                    if (j != 0) {
-                        matrix[0][j] = 0;
-                    } else {
-                        col0 = 0;
-                    }
+                    matrix[0][j] = 0;
                 }
             }
         }
 
-        // Step 2: Update inner matrix
-        for (int i = 1; i < m; i++) {
-            for (int j = 1; j < n; j++) {
-                if (matrix[0][j] == 0 || matrix[i][0] == 0) {
+        // Use markers
+        for(int i = 1; i < n; i++){
+            for(int j = 1; j < m; j++){
+                if(matrix[i][0] == 0 || matrix[0][j] == 0){
                     matrix[i][j] = 0;
                 }
             }
         }
 
-        // Step 3: Update first row
-        if (matrix[0][0] == 0) {
-            for (int j = 0; j < n; j++) {
-                matrix[0][j] = 0;
+        if(firstRowImpacted){
+            for(int col = 0; col < m; col++){
+                matrix[0][col] = 0;
             }
         }
 
-        // Step 4: Update first column
-        if (col0 == 0) {
-            for (int i = 0; i < m; i++) {
-                matrix[i][0] = 0;
+        if(firstColImpacted){
+            for(int row = 0; row < n; row++){
+                matrix[row][0] = 0;
             }
         }
     }
