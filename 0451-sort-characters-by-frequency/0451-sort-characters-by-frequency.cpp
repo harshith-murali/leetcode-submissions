@@ -13,7 +13,7 @@ public:
             v.push_back({it.second, it.first});
         }
 
-        sort(v.rbegin(), v.rend());
+        sort(begin(v) , end(v) , greater<>());
 
         string res = "";
 
