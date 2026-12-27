@@ -2,24 +2,12 @@ class Solution {
 public:
     string reverseWords(string s) {
         int n = s.length();
-
-        reverse(begin(s) , end(s));
-
-        int i = 0 , l = 0 , r = 0;
-
-        while(i < n){
-            while(i < n && s[i] != ' '){
-                s[r++] = s[i++];
-            }
-            if(l < r){ // l     r
-                reverse(s.begin() + l , s.begin() + r);
-
-                s[r] = ' ';
-                r++;
-                l = r;
-            }
-            i++;
+        stringstream ss(s);
+        string res = "";
+        string token;
+        while(ss >> token){
+            res = token + " " + res;
         }
-        return s.substr(0 , r-1);
+        return res.substr(0 , res.length() - 1);
     }
 };
