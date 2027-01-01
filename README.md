@@ -347,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/harshith-murali/leetcode-submissions/tree/master/0224-basic-calculator) |
 | [0268-missing-number](https://github.com/harshith-murali/leetcode-submissions/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/harshith-murali/leetcode-submissions/tree/master/0319-bulb-switcher) |
+| [0371-sum-of-two-integers](https://github.com/harshith-murali/leetcode-submissions/tree/master/0371-sum-of-two-integers) |
 | [0486-predict-the-winner](https://github.com/harshith-murali/leetcode-submissions/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/harshith-murali/leetcode-submissions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/harshith-murali/leetcode-submissions/tree/master/0672-bulb-switcher-ii) |
@@ -470,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/harshith-murali/leetcode-submissions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/harshith-murali/leetcode-submissions/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/harshith-murali/leetcode-submissions/tree/master/0338-counting-bits) |
+| [0371-sum-of-two-integers](https://github.com/harshith-murali/leetcode-submissions/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/harshith-murali/leetcode-submissions/tree/master/0389-find-the-difference) |
 | [0672-bulb-switcher-ii](https://github.com/harshith-murali/leetcode-submissions/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/harshith-murali/leetcode-submissions/tree/master/1386-cinema-seat-allocation) |
