@@ -1,21 +1,17 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        int largest = -1;
-        int secondLargest = -1;
+        bool seen = false;
 
-        for(char ch : s){
-            if(isdigit(ch)){
-                int digit = ch - '0';
+        for(char d = '9'; d >= '0'; d--) {
+            if(s.find(d) != string::npos) {
+                if(seen)
+                    return d - '0';
 
-                if(digit > largest){
-                    secondLargest = largest;
-                    largest = digit;
-                }else if(largest != digit && digit > secondLargest){
-                    secondLargest = digit;
-                }
+                seen = true;
             }
         }
-        return secondLargest;
+
+        return -1;
     }
 };
